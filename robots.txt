@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://setapartleadsllc-tech.github.io/car-repair-at-home-mobile-be97/sitemap.xml
